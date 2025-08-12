@@ -1,0 +1,27 @@
+---
+import { userLinks } from "../data/userData.js";
+---
+
+<section class="mt-12 flex w-full flex-col items-center gap-4 px-6">
+  {
+    userLinks.map((data) => (
+      <a
+        href={data.link}
+        class="bg-cyan-700 flex w-full max-w-[40rem] flex-1 items-center gap-12 rounded-2xl bg-[var(--button-flat)] p-4 text-[var(--secundary-color)] shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl active:translate-y-0"
+        data-astro-prefetch
+        target="_blank"
+        rel="nofollow noreferrer noopener"
+      >
+        <iconify-icon
+          icon={data.icon}
+          width="25"
+          height="25"
+          class="text-[var(--primary-color)]"
+        />
+        <span class="flex-1 text-left text-xl dark:text-gray-200 font-semibold leading-6">
+          {data.title}
+        </span>
+      </a>
+    ))
+  }
+</section>

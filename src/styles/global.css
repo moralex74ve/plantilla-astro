@@ -1,0 +1,32 @@
+@import "@fontsource-variable/montserrat";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../../node_modules/flowbite";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@theme {
+    --font-montserrat: 'Montserrat Variable', sans-serif;
+    --font-sans: 'Montserrat Variable', system-ui, sans-serif;
+    --color-mint-500: oklch(0.72 0.11 178);
+    --bg-tema: #e0dcf3;
+
+    --main-color: #2b007a;
+    --bg-color: #26242e;
+    --cards: #3f3d45;
+
+    --button-flat: #6a00ff;
+    --button-hover: #770fff;
+    --button-active: #6a00ff;
+    --border-color: #9d70ff;
+
+    --text-bold-color: #2b007a;
+    --text-highligth: #770fff;
+
+    --drop-shadow: 0px 4px 4px rgba(0, 0, 0, 0.333);
+
+
+  }

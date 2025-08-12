@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Boton from "../components/Boton.astro";
+import LatestYoutube from "../components/LatestYoutube.astro";
+import Profile from "../components/Profile.astro";
+import SocialIcons from "@components/SocialIcons.astro";
+import Radio from "@src/components/Radio.astro";
+import Nabvar from "@src/components/Nabvar.astro";
+---
+
+<Layout>
+  <main class="bg-gray-400 dark:bg-gray-900 flex flex-col items-center min-h-screen w-full max-w-[550px] mx-auto shadow-md rounded-xl pb-2">
+    <!-- <Nabvar /> -->
+    <Profile />
+    <SocialIcons />
+    <Boton />
+    <LatestYoutube />
+    <!-- <lite-youtube videoid="LII8Nfu1sOE"></lite-youtube> -->
+    <Radio />
+  </main>
+  <!-- <Kofi /> --> 
+</Layout>
+
